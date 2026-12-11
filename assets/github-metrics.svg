@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 136" width="100%" role="img" aria-label="GitHub Metrics: 1,984 Contributions, 1,525 Commits, 163 Pull requests, 43 Public repos, 17 Stars">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117" />
+      <stop offset="100%" stop-color="#161B22" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1F6FEB" />
+      <stop offset="50%" stop-color="#58A6FF" />
+      <stop offset="100%" stop-color="#1F6FEB" />
+    </linearGradient>
+    <linearGradient id="shimmer" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0" />
+      <stop offset="50%" stop-color="#58A6FF" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#58A6FF" stop-opacity="0" />
+    </linearGradient>
+    <style>
+      .card {
+        fill: url(#cardBg);
+        stroke: #30363D;
+        stroke-width: 1;
+      }
+      .divider {
+        stroke: #30363D;
+        stroke-width: 1;
+        stroke-dasharray: 76;
+        stroke-dashoffset: 76;
+        animation: drawDivider 0.7s ease-out forwards;
+      }
+      .d1 { animation-delay: 0.25s; }
+      .d2 { animation-delay: 0.35s; }
+      .d3 { animation-delay: 0.45s; }
+      .d4 { animation-delay: 0.55s; }
+
+      .col {
+        opacity: 0;
+        transform: translateY(10px);
+        animation: fadeUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      }
+      .c1 { animation-delay: 0.08s; }
+      .c2 { animation-delay: 0.18s; }
+      .c3 { animation-delay: 0.28s; }
+      .c4 { animation-delay: 0.38s; }
+      .c5 { animation-delay: 0.48s; }
+
+      .value {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+        font-size: 32px;
+        font-weight: 700;
+        fill: #F0F6FC;
+        letter-spacing: -0.5px;
+      }
+      .label {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+        font-size: 13px;
+        font-weight: 600;
+        fill: #C9D1D9;
+      }
+      .sub {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+        font-size: 11px;
+        font-weight: 400;
+        fill: #8B949E;
+      }
+      .bar {
+        fill: url(#accentGrad);
+        transform-origin: center;
+        animation: pulseBar 3.2s ease-in-out infinite;
+      }
+      .b1 { animation-delay: 0s; }
+      .b2 { animation-delay: 0.4s; }
+      .b3 { animation-delay: 0.8s; }
+      .b4 { animation-delay: 1.2s; }
+      .b5 { animation-delay: 1.6s; }
+
+      .sweep {
+        animation: sweepAcross 5.5s ease-in-out infinite;
+      }
+
+      @keyframes fadeUp {
+        from {
+          opacity: 0;
+          transform: translateY(10px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      @keyframes drawDivider {
+        to {
+          stroke-dashoffset: 0;
+        }
+      }
+      @keyframes pulseBar {
+        0%, 100% {
+          opacity: 0.35;
+        }
+        50% {
+          opacity: 0.95;
+        }
+      }
+      @keyframes sweepAcross {
+        0% {
+          transform: translateX(-320px);
+        }
+        55%, 100% {
+          transform: translateX(960px);
+        }
+      }
+    </style>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="898" height="134" rx="12" ry="12" />
+    </clipPath>
+  </defs>
+
+  <!-- Outer Card -->
+  <rect class="card" x="1" y="1" width="898" height="134" rx="12" ry="12" />
+
+  <!-- Subtle ambient shimmer sweep -->
+  <g clip-path="url(#cardClip)">
+    <rect class="sweep" x="0" y="0" width="260" height="136" fill="url(#shimmer)" />
+  </g>
+
+  <!-- Vertical Dividers -->
+  <line class="divider d1" x1="180" y1="30" x2="180" y2="106" />
+  <line class="divider d2" x1="360" y1="30" x2="360" y2="106" />
+  <line class="divider d3" x1="540" y1="30" x2="540" y2="106" />
+  <line class="divider d4" x1="720" y1="30" x2="720" y2="106" />
+
+  <!-- Column 1: Contributions -->
+  <g class="col c1">
+    <text class="value" x="90" y="58" text-anchor="middle">1,984</text>
+    <text class="label" x="90" y="82" text-anchor="middle">Contributions</text>
+    <text class="sub" x="90" y="100" text-anchor="middle">last 12 months</text>
+    <rect class="bar b1" x="62" y="114" width="56" height="2.5" rx="1.25" />
+  </g>
+
+  <!-- Column 2: Commits -->
+  <g class="col c2">
+    <text class="value" x="270" y="58" text-anchor="middle">1,525</text>
+    <text class="label" x="270" y="82" text-anchor="middle">Commits</text>
+    <text class="sub" x="270" y="100" text-anchor="middle">last 12 months</text>
+    <rect class="bar b2" x="242" y="114" width="56" height="2.5" rx="1.25" />
+  </g>
+
+  <!-- Column 3: Pull requests -->
+  <g class="col c3">
+    <text class="value" x="450" y="58" text-anchor="middle">163</text>
+    <text class="label" x="450" y="82" text-anchor="middle">Pull requests</text>
+    <text class="sub" x="450" y="100" text-anchor="middle">last 12 months</text>
+    <rect class="bar b3" x="422" y="114" width="56" height="2.5" rx="1.25" />
+  </g>
+
+  <!-- Column 4: Public repos -->
+  <g class="col c4">
+    <text class="value" x="630" y="58" text-anchor="middle">43</text>
+    <text class="label" x="630" y="82" text-anchor="middle">Public repos</text>
+    <text class="sub" x="630" y="100" text-anchor="middle">original work</text>
+    <rect class="bar b4" x="602" y="114" width="56" height="2.5" rx="1.25" />
+  </g>
+
+  <!-- Column 5: Stars -->
+  <g class="col c5">
+    <text class="value" x="810" y="58" text-anchor="middle">17</text>
+    <text class="label" x="810" y="82" text-anchor="middle">Stars</text>
+    <text class="sub" x="810" y="100" text-anchor="middle">across repos</text>
+    <rect class="bar b5" x="782" y="114" width="56" height="2.5" rx="1.25" />
+  </g>
+</svg>
