@@ -78,6 +78,8 @@ I aim for **clear architecture, secure defaults, useful observability, reusable 
 
 <div align="center">
   <img src="./assets/github-stats.gif" width="100%" alt="Animated GitHub statistics for contributions, commits, pull requests, public repositories, and stars earned" />
+  <br />
+  <img src="./assets/contribution-graph.svg" width="100%" alt="GitHub contribution activity over the last 12 months" />
 </div>
 
 <p align="center"><sub>Generated from GitHub's public profile and contribution data. Statistics refresh daily through GitHub Actions. Stars earned count stars on original public repositories; forks are excluded.</sub></p>
