@@ -1,0 +1,46 @@
+name: Update GitHub Profile Metrics
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/scripts/generate-metrics.mjs"
+      - ".github/workflows/update-metrics.yml"
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-metrics:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Generate animated metrics SVG
+        env:
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          METRICS_TOKEN: ${{ secrets.METRICS_TOKEN }}
+        run: node .github/scripts/generate-metrics.mjs
+
+      - name: Commit and push updated metrics
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet assets/github-metrics.svg; then
+            git add assets/github-metrics.svg
+            git commit -m "chore: update live GitHub metrics SVG"
+            git push
+          else
+            echo "No metric changes to commit."
+          fi
