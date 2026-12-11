@@ -1,38 +1,42 @@
-# Install the self-hosted GitHub profile statistics
+# Install the Clerans GitHub profile README
 
-This package is designed for the special profile repository **Clerans/Clerans**.
+This package is intended for the special profile repository named **Clerans/Clerans**.
+
+## Files
+
+- `README.md` — the redesigned, minimal profile page.
+- `assets/profile-header.svg` — locally stored profile banner.
+- `assets/github-stats.gif` and `assets/contribution-graph.svg` — initial placeholders that are replaced with real account data by the first workflow run.
+- `.github/workflows/update-github-stats.yml` — scheduled GitHub Actions workflow.
+- `scripts/generate_github_stats.py` — generator for live statistics and charts.
 
 ## Install
 
-1. Replace the repository's `README.md` with this package's `README.md`.
-2. Copy `.github/workflows/update-github-stats.yml` into the same path in your repository.
-3. Copy `scripts/generate_github_stats.py` into the same path in your repository.
-4. Create an `assets` folder if it does not already exist. The workflow creates or updates the generated images in this folder.
-5. Commit and push the files to the repository's default branch.
-6. Open **Settings → Actions → General** and confirm the workflow has permission to read and write repository contents. The workflow declares `contents: write`; repository or organization policy must not override it.
-7. Open **Actions → Update GitHub profile statistics → Run workflow**. Wait for the run to finish successfully, then reload your profile README.
+1. Extract the package into a temporary folder.
+2. Copy `README.md`, `assets/`, `.github/`, and `scripts/` into the root of `Clerans/Clerans`.
+3. Commit and push the changes to the default branch.
+4. In the repository, open **Settings → Actions → General** and ensure the workflow has permission to read and write repository contents. The workflow requests `contents: write`; repository or organization policy must allow it.
+5. Open **Actions → Update GitHub profile statistics → Run workflow**.
+6. After the workflow finishes successfully, reload your GitHub profile. The placeholder statistics will have been replaced by generated images based on your account.
 
-The workflow uses the repository-provided `GITHUB_TOKEN`; no personal access token or additional secret is required. It reads publicly accessible GitHub profile, repository, contribution, and language data. It commits these generated files:
+The workflow uses the automatically provided `GITHUB_TOKEN`. No personal access token or additional secret is needed.
 
-- `assets/github-stats.gif` — animated five-metric strip
-- `assets/contribution-streak.svg` — rolling 12-month total, current streak, and longest streak
-- `assets/contribution-graph.svg` — local contribution heatmap
-- `assets/top-languages.svg` — language distribution from original public repositories
+## What is refreshed
 
-The workflow refreshes the assets daily and when the README, generator script, or workflow changes.
+- `assets/github-stats.gif` — animated contributions, commits, pull requests, public repositories, and stars earned.
+- `assets/contribution-graph.svg` — contribution heatmap for the rolling 12-month period.
+
+The workflow runs daily and when the README, generator, or workflow changes.
 
 ## Metric definitions
 
-- **Contributions:** GitHub contribution-calendar total for the rolling 12-month period.
-- **Commits:** GitHub commit-contribution total for the same period.
-- **Pull requests:** GitHub pull-request contribution total for the same period.
-- **Public repos:** Current public repository count reported by GitHub.
-- **Stars earned:** Sum of stars on the account's original public repositories; forks are excluded.
-- **Languages:** Aggregated GitHub language-byte totals from original public repositories; forks are excluded.
-- **Current / longest streak:** Consecutive contribution days calculated from the returned rolling 12-month contribution calendar.
+- **Contributions, commits, and pull requests:** GitHub contribution totals for the rolling 12-month period.
+- **Public repositories:** Current public repository count reported by GitHub.
+- **Stars earned:** Sum of stars on original public repositories; forks are excluded.
+- **Contribution graph:** Daily contribution counts returned by GitHub's contribution calendar.
 
-The contribution totals follow GitHub's contribution model. They are not necessarily the same as counting every commit in every branch. The generator stops with an error rather than publishing incomplete repository totals if GitHub's API does not return the full public repository list.
+These values follow GitHub's contribution model. They are not necessarily identical to counting every commit across every branch.
 
-## If the workflow fails
+## Troubleshooting
 
-Open the failed workflow run and inspect its first red step. Confirm that GitHub Actions is enabled and that the repository's Actions permissions allow the workflow to write repository contents. Do not put a personal access token in the README or in the script. The built-in `GITHUB_TOKEN` is supplied securely by GitHub Actions.
+If the workflow fails, inspect the first failed step in the Actions run. Confirm that Actions are enabled and repository settings allow `GITHUB_TOKEN` to write repository contents. Do not put a personal access token in the README or commit one to the repository.

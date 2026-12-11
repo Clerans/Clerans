@@ -356,8 +356,7 @@ def main() -> int:
     assets = Path(args.assets_dir)
     try:
         contribution_data = get_contributions(args.username, token)
-        public_repos, stars, original_repos = get_profile_repositories(args.username, token)
-        languages = get_language_totals(original_repos, token)
+        public_repos, stars, _original_repos = get_profile_repositories(args.username, token)
         stats = {
             "contributions": contribution_data["contributions"],
             "commits": contribution_data["commits"],
@@ -365,11 +364,8 @@ def main() -> int:
             "public_repos": public_repos,
             "stars": stars,
         }
-        days = flatten_days(contribution_data["weeks"])
         generate_gif(stats, assets / "github-stats.gif")
         generate_contribution_graph(contribution_data["weeks"], contribution_data["generated_at"], assets / "contribution-graph.svg")
-        generate_streak_card(days, contribution_data["generated_at"], assets / "contribution-streak.svg")
-        generate_languages_card(languages, assets / "top-languages.svg")
         print(f"Generated local GitHub profile assets for @{args.username}: {stats}")
         return 0
     except (requests.RequestException, KeyError, TypeError, ValueError, RuntimeError) as exc:

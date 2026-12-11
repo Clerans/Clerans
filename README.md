@@ -1,223 +1,100 @@
-<!--
-  GitHub profile README for @Clerans
-  Repository: https://github.com/Clerans/Clerans
-  Profile statistics and charts are generated locally by GitHub Actions.
--->
-
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,55:161B22,100:1F6FEB&height=210&section=header&text=Michael%20Clerans&fontSize=46&fontColor=F0F6FC&fontAlignY=36&desc=SOFTWARE%20ENGINEERING%20%E2%80%A2%20FULL-STACK%20%E2%80%A2%20MOBILE%20%E2%80%A2%20AI&descAlignY=59&descSize=14" alt="Michael Clerans profile banner" />
-
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3200&pause=1000&color=58A6FF&center=true&vCenter=true&width=760&lines=Building+useful+software%2C+from+interface+to+infrastructure;Engineering+mobile%2C+web%2C+and+backend+systems;Focused+on+clean+architecture%2C+security%2C+and+reliability" alt="Animated introduction" />
-
-  <br />
-
-  <a href="https://michael-clerans-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-161B22?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/michael-clerans"><img src="https://img.shields.io/badge/LinkedIn-Connect-161B22?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
-  <a href="mailto:michaelclerans01@gmail.com"><img src="https://img.shields.io/badge/Email-Get_in_touch-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
-  <a href="https://github.com/Clerans"><img src="https://img.shields.io/badge/GitHub-@Clerans-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-
-  <br /><br />
-
-  ![Profile views](https://komarev.com/ghpvc/?username=Clerans&style=flat-square&color=1F6FEB&label=PROFILE+VIEWS)
+  <img src="./assets/profile-header.svg" width="100%" alt="Michael Clerans — Software Engineer" />
+  <p>
+    <a href="https://michael-clerans-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-161B22?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+    <a href="https://linkedin.com/in/michelclerans"><img src="https://img.shields.io/badge/LinkedIn-Connect-161B22?style=flat-square&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
+    <a href="mailto:michaelclerans01@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-161B22?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email" /></a>
+    <a href="https://github.com/Clerans"><img src="https://img.shields.io/badge/GitHub-@Clerans-161B22?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+  </p>
+  <img src="https://komarev.com/ghpvc/?username=Clerans&style=flat-square&color=1F6FEB&label=PROFILE+VIEWS" alt="Profile views" />
 </div>
 
----
+## About
 
-## `whoami` — About
+I'm **Michael Clerans**, a software engineer focused on building useful products across **web, mobile, backend, and infrastructure**. I enjoy taking ideas from user flows and interface design through API development, data modelling, integrations, testing, and deployment.
 
-I'm **Michael Clerans**, a software developer focused on building practical, end-to-end digital products. I work across **mobile applications, web interfaces, backend services, databases, and deployment workflows**—with an interest in the engineering decisions that make software maintainable, secure, and dependable.
+**Education:** BIT (Hons) in Networking & Mobile Computing  
+**Engineering interests:** Product engineering · Backend architecture · Application security · AI systems · DevOps
 
-- 🎓 **Education:** BIT (Hons) in Networking & Mobile Computing
-- 🧩 **Core work:** Full-stack application development, mobile engineering, REST APIs, and system integration
-- 🖥️ **Systems operations:** POS troubleshooting, server backups, hosting/domain administration, and application support
-- 🏗️ **Product focus:** Business platforms, point-of-sale workflows, operational tools, and AI-enabled systems
-- 🔐 **Engineering interests:** Clean architecture, application security, observability, testing, and DevOps
-- 🚀 **Current direction:** Building and improving products through **NEXVISION AI**, **NEXUSPOS**, and related initiatives connected to **NEXVISION Technologies**
+## Current focus
 
-I enjoy taking a product from an idea and a user flow through implementation, data modelling, integrations, testing, and deployment.
+- **AI platform engineering** — provider integrations, secure key management, security primitives, and observability.
+- **Full-stack product development** — business platforms, POS workflows, customer applications, and operational tools.
+- **Reliable delivery** — typed APIs, PostgreSQL/Redis data layers, Docker environments, automated testing, and CI/CD.
 
-## `currently_working_on` — Focus
+## Technology
 
-| Area | Current focus |
-|---|---|
-| **AI engineering** | Platform foundations, provider integrations, secure key handling, and observability |
-| **Backend engineering** | TypeScript services, API design, authentication, validation, and database architecture |
-| **Web & mobile** | Next.js, React, React Native, Expo, reusable UI systems, and application workflows |
-| **Infrastructure** | Docker-based development, PostgreSQL/Redis environments, CI pipelines, and deployment practices |
+**Languages**  
+<img src="https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" /> <img src="https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" /> <img src="https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=3776AB" alt="Python" /> <img src="https://img.shields.io/badge/Dart-161B22?style=flat-square&logo=dart&logoColor=0175C2" alt="Dart" /> <img src="https://img.shields.io/badge/PHP-161B22?style=flat-square&logo=php&logoColor=777BB4" alt="PHP" />
 
-## `tech_stack` — Technologies
+**Web & mobile**  
+<img src="https://img.shields.io/badge/Next.js-161B22?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" /> <img src="https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=61DAFB" alt="React" /> <img src="https://img.shields.io/badge/React_Native-161B22?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" /> <img src="https://img.shields.io/badge/Expo-161B22?style=flat-square&logo=expo&logoColor=white" alt="Expo" /> <img src="https://img.shields.io/badge/Flutter-161B22?style=flat-square&logo=flutter&logoColor=02569B" alt="Flutter" /> <img src="https://img.shields.io/badge/Tailwind_CSS-161B22?style=flat-square&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" /> <img src="https://img.shields.io/badge/Vite-161B22?style=flat-square&logo=vite&logoColor=646CFF" alt="Vite" />
 
-The technologies below reflect tools used across my projects and development workflows. They are not intended to imply equal depth in every tool.
+**Backend & data**  
+<img src="https://img.shields.io/badge/Node.js-161B22?style=flat-square&logo=nodedotjs&logoColor=5FA04E" alt="Node.js" /> <img src="https://img.shields.io/badge/Express-161B22?style=flat-square&logo=express&logoColor=white" alt="Express" /> <img src="https://img.shields.io/badge/Prisma-161B22?style=flat-square&logo=prisma&logoColor=white" alt="Prisma" /> <img src="https://img.shields.io/badge/PostgreSQL-161B22?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Redis-161B22?style=flat-square&logo=redis&logoColor=DC382D" alt="Redis" /> <img src="https://img.shields.io/badge/MongoDB-161B22?style=flat-square&logo=mongodb&logoColor=47A248" alt="MongoDB" /> <img src="https://img.shields.io/badge/MySQL-161B22?style=flat-square&logo=mysql&logoColor=4479A1" alt="MySQL" /> <img src="https://img.shields.io/badge/Socket.IO-161B22?style=flat-square&logo=socketdotio&logoColor=white" alt="Socket.IO" />
 
-### Languages & application development
+**Cloud & tools**  
+<img src="https://img.shields.io/badge/Docker-161B22?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker" /> <img src="https://img.shields.io/badge/GitHub_Actions-161B22?style=flat-square&logo=githubactions&logoColor=2088FF" alt="GitHub Actions" /> <img src="https://img.shields.io/badge/Vercel-161B22?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" /> <img src="https://img.shields.io/badge/Railway-161B22?style=flat-square&logo=railway&logoColor=white" alt="Railway" /> <img src="https://img.shields.io/badge/Supabase-161B22?style=flat-square&logo=supabase&logoColor=3FCF8E" alt="Supabase" /> <img src="https://img.shields.io/badge/Figma-161B22?style=flat-square&logo=figma&logoColor=F24E1E" alt="Figma" /> <img src="https://img.shields.io/badge/Google_Cloud-161B22?style=flat-square&logo=googlecloud&logoColor=4285F4" alt="Google Cloud" />
 
-<p>
-  <img src="https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Dart-0D1117?style=for-the-badge&logo=dart&logoColor=0175C2" alt="Dart" />
-  <img src="https://img.shields.io/badge/PHP-0D1117?style=for-the-badge&logo=php&logoColor=777BB4" alt="PHP" />
-</p>
+**Implementation areas:** REST APIs · JWT authentication · bcrypt · Zod validation · Role-based access · Real-time features · Database modelling · CI/CD · Automated testing · Application security · Observability
 
-### Frontend & mobile
+## Selected work
 
-<p>
-  <img src="https://img.shields.io/badge/Next.js-0D1117?style=for-the-badge&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js" />
-  <img src="https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/React_Native-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
-  <img src="https://img.shields.io/badge/Expo-0D1117?style=for-the-badge&logo=expo&logoColor=FFFFFF" alt="Expo" />
-  <img src="https://img.shields.io/badge/Flutter-0D1117?style=for-the-badge&logo=flutter&logoColor=02569B" alt="Flutter" />
-  <img src="https://img.shields.io/badge/Vite-0D1117?style=for-the-badge&logo=vite&logoColor=646CFF" alt="Vite" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-0D1117?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/shadcn%2Fui-0D1117?style=for-the-badge&logo=shadcnui&logoColor=FFFFFF" alt="shadcn/ui" />
-</p>
+### NEXVISION AI — AI platform foundations
 
-`Next.js App Router` · `React Router` · `TanStack Query` · `TanStack Table` · `Radix UI` · `React Hook Form` · `Zod`
+**Active development** · Building core platform foundations around provider integrations, secure credential handling, security primitives, and observability. Implemented structured logging, security foundations, provider key-vault foundations, and a Prisma data layer; verified the development environment with PostgreSQL 16 and Redis 7.
 
-### Backend, data & integrations
+`TypeScript` `Node.js` `Prisma` `PostgreSQL` `Redis` `Docker`
 
-<p>
-  <img src="https://img.shields.io/badge/Node.js-0D1117?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express-0D1117?style=for-the-badge&logo=express&logoColor=FFFFFF" alt="Express" />
-  <img src="https://img.shields.io/badge/Prisma-0D1117?style=for-the-badge&logo=prisma&logoColor=FFFFFF" alt="Prisma" />
-  <img src="https://img.shields.io/badge/PostgreSQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Redis-0D1117?style=for-the-badge&logo=redis&logoColor=DC382D" alt="Redis" />
-  <img src="https://img.shields.io/badge/MongoDB-0D1117?style=for-the-badge&logo=mongodb&logoColor=47A248" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/MySQL-0D1117?style=for-the-badge&logo=mysql&logoColor=4479A1" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Socket.IO-0D1117?style=for-the-badge&logo=socketdotio&logoColor=FFFFFF" alt="Socket.IO" />
-</p>
+### NEXUSPOS — Point of sale & business operations
 
-### Cloud, DevOps & engineering tools
+**In development** · A feature-rich business platform focused on POS and operational workflows. Backend type-checking and build verification have been completed; frontend validation and production-readiness work remain ongoing.
 
-<p>
-  <img src="https://img.shields.io/badge/Docker-0D1117?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-0D1117?style=for-the-badge&logo=githubactions&logoColor=2088FF" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/Vercel-0D1117?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="Vercel" />
-  <img src="https://img.shields.io/badge/Railway-0D1117?style=for-the-badge&logo=railway&logoColor=FFFFFF" alt="Railway" />
-  <img src="https://img.shields.io/badge/Supabase-0D1117?style=for-the-badge&logo=supabase&logoColor=3FCF8E" alt="Supabase" />
-  <img src="https://img.shields.io/badge/Figma-0D1117?style=for-the-badge&logo=figma&logoColor=F24E1E" alt="Figma" />
-  <img src="https://img.shields.io/badge/Google_Cloud-0D1117?style=for-the-badge&logo=googlecloud&logoColor=4285F4" alt="Google Cloud" />
-</p>
+`React` `TypeScript` `Node.js` `Express` `PostgreSQL` `Prisma`
 
-`OpenCode` · `Antigravity` · `Git` · `PowerShell`
+### TEZLAA Food App — Food-service product ecosystem
 
-### Practices & implementation areas
+Customer-facing mobile app and admin workflows covering POS, products, inventory, purchase orders, goods-received notes, HR, and reports. Includes real-time services and PayHere sandbox integration.
 
-`REST APIs` · `JWT authentication` · `bcrypt` · `Zod validation` · `Role-based access` · `Real-time features` · `Database modelling` · `CI/CD` · `Automated testing` · `Application security` · `Observability`
+`React Native` `Expo` `Express` `Socket.IO` `PostgreSQL` `Prisma`
 
-## `selected_work` — Featured projects
+### Bulk SMS Platform — Messaging integrations
 
-> A selection of products and prototypes I've worked on. Development status is stated explicitly; these descriptions do not imply that every project is publicly deployed or production-ready.
+A bulk messaging system integrating external SMS gateways. Notify.lk and SMSlenz integrations have been tested, with deployment workflows using Railway and Vercel.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🧠 NEXVISION AI</h3>
-      <p><strong>AI platform foundations · Active development</strong></p>
-      <p>Developing the engineering foundation for an AI-focused software platform, with attention to secure provider management and operational visibility.</p>
-      <ul>
-        <li>Observability and structured logging foundations</li>
-        <li>Security primitives and provider key vault foundations</li>
-        <li>Prisma-based data layer</li>
-        <li>Development verification with PostgreSQL 16 and Redis 7</li>
-      </ul>
-      <p><sub>TypeScript · Node.js · Prisma · PostgreSQL · Redis · Docker</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🧾 NEXUSPOS</h3>
-      <p><strong>Point-of-sale & business operations · In development</strong></p>
-      <p>A feature-rich POS initiative focused on bringing business workflows into one application.</p>
-      <ul>
-        <li>Full-stack POS application and business workflows</li>
-        <li>Backend services implemented with TypeScript</li>
-        <li>Backend type-checking and build verification completed</li>
-        <li>Frontend validation and production-readiness work ongoing</li>
-      </ul>
-      <p><sub>React · TypeScript · Node.js · Express · PostgreSQL · Prisma</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🍽️ TEZLAA Food App</h3>
-      <p><strong>Food-service product ecosystem · Development</strong></p>
-      <p>A connected food-service application covering customer experiences and day-to-day business operations.</p>
-      <ul>
-        <li>React Native Expo customer application</li>
-        <li>Admin and POS workflows</li>
-        <li>Inventory, purchase orders, GRN, HR, and reports</li>
-        <li>Socket.IO services and PayHere sandbox integration</li>
-      </ul>
-      <p><sub>React Native · Expo · Express · Socket.IO · PostgreSQL · Prisma</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>✉️ Bulk SMS Platform</h3>
-      <p><strong>Messaging integration project</strong></p>
-      <p>A bulk messaging system built to work with external SMS gateway providers.</p>
-      <ul>
-        <li>Notify.lk and SMSlenz integrations tested</li>
-        <li>Deployment workflows using Railway and Vercel</li>
-        <li>API-driven messaging functionality</li>
-      </ul>
-      <p><sub>JavaScript · APIs · Railway · Vercel · SMS gateways</sub></p>
-    </td>
-  </tr>
-</table>
+`JavaScript` `REST APIs` `Notify.lk` `SMSlenz` `Railway` `Vercel`
 
-### Other experiments
+**Other projects:** SmartLanka Trade (fintech mobile proof of concept) · GPA Calculator (Flutter) · Country Insights Dashboard (API-powered data visualisation) · Mobile Shop App (React Native prototype).
 
-- **SmartLanka Trade** — fintech mobile application proof of concept.
-- **GPA Calculator** — Flutter-based academic GPA calculator.
-- **Country Insights Dashboard** — API-powered web dashboard with charts and dynamic data.
-- **Mobile Shop App** — React Native application prototype with authentication, cart, and profile workflows.
+[Explore all repositories →](https://github.com/Clerans?tab=repositories)
 
-[Browse all repositories →](https://github.com/Clerans?tab=repositories)
+## Engineering approach
 
-## `engineering_mindset` — How I approach software
+I aim for **clear architecture, secure defaults, useful observability, reusable components, and maintainable delivery**—without adding complexity that a product does not need.
 
-```text
-Understand the problem
-        ↓
-Design the user flow and system boundaries
-        ↓
-Build maintainable interfaces and typed APIs
-        ↓
-Model data and protect application boundaries
-        ↓
-Test integrations, failure paths, and permissions
-        ↓
-Automate builds and deployment where practical
-        ↓
-Monitor, learn, and improve
-```
+`Understand` → `Design` → `Build` → `Validate` → `Deploy` → `Improve`
 
-I value **clear architecture over unnecessary complexity**, secure defaults, useful observability, reusable components, and honest documentation of what is—and isn't—ready for production.
-
-## `github_activity` — GitHub statistics
+## GitHub activity
 
 <div align="center">
-  <img src="./assets/github-stats.gif" width="100%" alt="Animated GitHub statistics for Clerans: contributions, commits, pull requests, public repositories, and stars earned" />
+  <img src="./assets/github-stats.gif" width="100%" alt="Animated GitHub statistics for contributions, commits, pull requests, public repositories, and stars earned" />
   <br />
-  <img src="./assets/contribution-streak.svg" width="100%" alt="GitHub contribution totals and streak lengths for the last 12 months" />
-  <br />
-  <img src="./assets/contribution-graph.svg" width="100%" alt="GitHub contribution activity heatmap for the last 12 months" />
-  <br />
-  <img src="./assets/top-languages.svg" width="100%" alt="Most used programming languages across original public repositories" />
+  <img src="./assets/contribution-graph.svg" width="100%" alt="GitHub contribution activity over the last 12 months" />
 </div>
 
-<p align="center"><sub>All activity graphics are generated from GitHub's API by this repository's GitHub Actions workflow. The workflow refreshes them daily. Contributions, commits, and pull requests use GitHub's contribution totals for the rolling 12-month period. Stars earned are summed across original public repositories; forks are excluded. Language percentages are based on GitHub's reported code bytes in original public repositories.</sub></p>
+<p align="center"><sub>Generated from GitHub's public profile and contribution data. Statistics refresh daily through GitHub Actions. Stars earned count stars on original public repositories; forks are excluded.</sub></p>
 
-## `connect` — Get in touch
+## Connect
 
-I'm interested in meaningful engineering challenges, product collaboration, and opportunities to build useful software.
+Open to meaningful engineering challenges, product collaboration, and opportunities to build useful software.
 
 <p>
   <a href="https://michael-clerans-portfolio.vercel.app">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/michael-clerans">LinkedIn</a> ·
+  <a href="https://linkedin.com/in/michelclerans">LinkedIn</a> ·
   <a href="mailto:michaelclerans01@gmail.com">Email</a> ·
   <a href="https://github.com/Clerans">GitHub</a>
 </p>
 
 <div align="center">
   <sub>Build with purpose. Engineer with care. Improve continuously.</sub>
-  <br /><br />
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1F6FEB,55:161B22,100:0D1117&height=100&section=footer" alt="Footer divider" />
 </div>
