@@ -82,13 +82,6 @@ def get_contributions(username: str, token: str) -> dict[str, Any]:
         contributionsCollection(from: $from, to: $to) {
           contributionCalendar {
             totalContributions
-            weeks {
-              contributionDays {
-                contributionCount
-                date
-                weekday
-              }
-            }
           }
           totalCommitContributions
           totalPullRequestContributions
@@ -124,7 +117,6 @@ def get_contributions(username: str, token: str) -> dict[str, Any]:
         "contributions": int(calendar["totalContributions"]),
         "commits": int(collection["totalCommitContributions"]),
         "pull_requests": int(collection["totalPullRequestContributions"]),
-        "weeks": calendar["weeks"],
         "generated_at": now,
     }
 
@@ -203,113 +195,6 @@ def generate_gif(stats: dict[str, int], output: Path) -> None:
     frames[0].save(output, format="GIF", save_all=True, append_images=frames[1:], duration=durations, loop=0, optimize=True, disposal=2)
 
 
-def flatten_days(weeks: list[dict[str, Any]]) -> list[dict[str, Any]]:
-    days = [day for week in weeks for day in week.get("contributionDays", [])]
-    return sorted(days, key=lambda day: day["date"])
-
-
-def streak_values(days: list[dict[str, Any]], today: date) -> tuple[int, int]:
-    if not days:
-        return 0, 0
-    longest = 0
-    run = 0
-    for day in days:
-        if int(day["contributionCount"]) > 0:
-            run += 1
-            longest = max(longest, run)
-        else:
-            run = 0
-
-    current = 0
-    end_index = len(days) - 1
-    last_date = date.fromisoformat(days[end_index]["date"])
-    if last_date == today and int(days[end_index]["contributionCount"]) == 0:
-        end_index -= 1
-    if end_index >= 0:
-        end_date = date.fromisoformat(days[end_index]["date"])
-        if end_date in (today, today - timedelta(days=1)) and int(days[end_index]["contributionCount"]) > 0:
-            for index in range(end_index, -1, -1):
-                if int(days[index]["contributionCount"]) == 0:
-                    break
-                current += 1
-    return current, longest
-
-
-def generate_contribution_graph(weeks: list[dict[str, Any]], generated_at: datetime, output: Path) -> None:
-    days = flatten_days(weeks)
-    width, height = 1040, 170
-    left, top, cell, gap = 48, 45, 12, 4
-    step = cell + gap
-    colors = ["#161B22", "#0E4429", "#006D32", "#26A641", "#39D353"]
-    max_weeks = max(1, len(weeks))
-    grid_width = max_weeks * step - gap
-    svg = [
-        f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}">',
-        '<rect width="100%" height="100%" rx="12" fill="#0D1117" stroke="#30363D"/>',
-        '<text x="24" y="25" fill="#F0F6FC" font-family="Arial,sans-serif" font-size="14" font-weight="700">CONTRIBUTION ACTIVITY</text>',
-        f'<text x="{width - 24}" y="25" text-anchor="end" fill="#8B949E" font-family="Arial,sans-serif" font-size="11">LAST 12 MONTHS · UPDATED {generated_at:%Y-%m-%d} UTC</text>',
-    ]
-    for label, row in (("Mon", 1), ("Wed", 3), ("Fri", 5)):
-        y = top + row * step + 10
-        svg.append(f'<text x="{left - 12}" y="{y}" text-anchor="end" fill="#8B949E" font-family="Arial,sans-serif" font-size="10">{label}</text>')
-
-    month_seen: set[str] = set()
-    for week_index, week in enumerate(weeks):
-        for day in week.get("contributionDays", []):
-            day_date = date.fromisoformat(day["date"])
-            weekday = int(day.get("weekday", day_date.weekday()))
-            # GitHub weekday: Sunday=0; calendar graph rows also start on Sunday.
-            row = weekday
-            count = int(day["contributionCount"])
-            level = 0 if count == 0 else 1 if count <= 2 else 2 if count <= 5 else 3 if count <= 9 else 4
-            x = left + week_index * step
-            y = top + row * step
-            title = html.escape(f"{count} contributions on {day_date.isoformat()}")
-            svg.append(f'<rect x="{x}" y="{y}" width="{cell}" height="{cell}" rx="3" fill="{colors[level]}"><title>{title}</title></rect>')
-            month_key = day_date.strftime("%Y-%m")
-            if day_date.day <= 7 and month_key not in month_seen:
-                svg.append(f'<text x="{x}" y="{top - 9}" fill="#8B949E" font-family="Arial,sans-serif" font-size="10">{day_date.strftime("%b")}</text>')
-                month_seen.add(month_key)
-    legend_y = height - 17
-    legend_x = width - 156
-    svg.append(f'<text x="{legend_x - 43}" y="{legend_y + 9}" fill="#8B949E" font-family="Arial,sans-serif" font-size="10">Less</text>')
-    for index, color in enumerate(colors):
-        svg.append(f'<rect x="{legend_x + index * 16}" y="{legend_y}" width="11" height="11" rx="2" fill="{color}"/>')
-    svg.append(f'<text x="{legend_x + 91}" y="{legend_y + 9}" fill="#8B949E" font-family="Arial,sans-serif" font-size="10">More</text>')
-    svg.append("</svg>")
-    output.parent.mkdir(parents=True, exist_ok=True)
-    output.write_text("\n".join(svg), encoding="utf-8")
-
-
-def generate_streak_card(days: list[dict[str, Any]], generated_at: datetime, output: Path) -> None:
-    current, longest = streak_values(days, generated_at.date())
-    total = sum(int(day["contributionCount"]) for day in days)
-    width, height = 1040, 160
-    metrics = [
-        (f"{total:,}", "TOTAL CONTRIBUTIONS", "last 12 months"),
-        (str(current), "CURRENT STREAK", "consecutive days"),
-        (str(longest), "LONGEST STREAK", "last 12 months"),
-    ]
-    svg = [
-        f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}">',
-        '<rect width="100%" height="100%" rx="12" fill="#0D1117" stroke="#30363D"/>',
-    ]
-    section = width / 3
-    for i, (number, label, subtitle) in enumerate(metrics):
-        center = section * i + section / 2
-        if i:
-            x = int(section * i)
-            svg.append(f'<line x1="{x}" y1="25" x2="{x}" y2="135" stroke="#30363D"/>')
-        svg.extend([
-            f'<text x="{center}" y="64" text-anchor="middle" fill="#58A6FF" font-family="Arial,sans-serif" font-size="35" font-weight="700">{html.escape(number)}</text>',
-            f'<text x="{center}" y="94" text-anchor="middle" fill="#F0F6FC" font-family="Arial,sans-serif" font-size="13" font-weight="700">{label}</text>',
-            f'<text x="{center}" y="116" text-anchor="middle" fill="#8B949E" font-family="Arial,sans-serif" font-size="11">{subtitle}</text>',
-        ])
-    svg.append("</svg>")
-    output.parent.mkdir(parents=True, exist_ok=True)
-    output.write_text("\n".join(svg), encoding="utf-8")
-
-
 def generate_languages_card(language_totals: dict[str, int], output: Path) -> None:
     width, height = 1040, 300
     total = sum(language_totals.values())
@@ -365,7 +250,6 @@ def main() -> int:
             "stars": stars,
         }
         generate_gif(stats, assets / "github-stats.gif")
-        generate_contribution_graph(contribution_data["weeks"], contribution_data["generated_at"], assets / "contribution-graph.svg")
         print(f"Generated local GitHub profile assets for @{args.username}: {stats}")
         return 0
     except (requests.RequestException, KeyError, TypeError, ValueError, RuntimeError) as exc:

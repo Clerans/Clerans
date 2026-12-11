@@ -6,7 +6,7 @@ This package is intended for the special profile repository named **Clerans/Cler
 
 - `README.md` — the redesigned, minimal profile page.
 - `assets/profile-header.svg` — locally stored profile banner.
-- `assets/github-stats.gif` and `assets/contribution-graph.svg` — initial placeholders that are replaced with real account data by the first workflow run.
+- `assets/github-stats.gif` — an initial placeholder replaced with real account data by the first workflow run.
 - `.github/workflows/update-github-stats.yml` — scheduled GitHub Actions workflow.
 - `scripts/generate_github_stats.py` — generator for live statistics and charts.
 
@@ -24,7 +24,6 @@ The workflow uses the automatically provided `GITHUB_TOKEN`. No personal access 
 ## What is refreshed
 
 - `assets/github-stats.gif` — animated contributions, commits, pull requests, public repositories, and stars earned.
-- `assets/contribution-graph.svg` — contribution heatmap for the rolling 12-month period.
 
 The workflow runs daily and when the README, generator, or workflow changes.
 
@@ -33,7 +32,6 @@ The workflow runs daily and when the README, generator, or workflow changes.
 - **Contributions, commits, and pull requests:** GitHub contribution totals for the rolling 12-month period.
 - **Public repositories:** Current public repository count reported by GitHub.
 - **Stars earned:** Sum of stars on original public repositories; forks are excluded.
-- **Contribution graph:** Daily contribution counts returned by GitHub's contribution calendar.
 
 These values follow GitHub's contribution model. They are not necessarily identical to counting every commit across every branch.
 
