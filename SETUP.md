@@ -17,7 +17,7 @@ This package is intended for the special profile repository named **Clerans/Cler
 2. Copy `README.md`, `assets/`, `.github/`, and `scripts/` into the root of `Clerans/Clerans`.
 3. Commit and push the changes to the default branch.
 4. In the repository, open **Settings → Actions → General** and ensure the workflow has permission to read and write repository contents. The workflow requests `contents: write`; repository or organization policy must allow it.
-5. Open **Settings → Secrets and variables → Actions** and add a repository secret named `GH_STATS_TOKEN` containing a GitHub personal access token with minimum read permissions (e.g. `read:user` or public profile read access).
+5. Optionally open **Settings → Secrets and variables → Actions** and add a repository secret named `GH_STATS_TOKEN` containing a GitHub personal access token with minimum read permissions (e.g. `read:user`). If `GH_STATS_TOKEN` is not set, the workflow falls back to the automatic `GITHUB_TOKEN` for public profile and contribution data.
 6. Open **Actions → Update GitHub profile statistics → Run workflow**.
 7. After the workflow finishes successfully, reload your GitHub profile. The placeholder statistics will have been replaced by generated images based on your account.
 

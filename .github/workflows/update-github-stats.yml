@@ -40,6 +40,7 @@ jobs:
       - name: Generate local GitHub statistics and streak card
         env:
           GH_STATS_TOKEN: ${{ secrets.GH_STATS_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USERNAME: Clerans
           STREAK_TIMEZONE: Asia/Colombo
         run: python scripts/generate_github_stats.py --assets-dir assets
